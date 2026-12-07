@@ -5,17 +5,14 @@ import { Play, Loader2 } from "lucide-react";
 import spotifyIcon from "@/assets/spotify-icon.png";
 import amazonMusicIcon from "@/assets/amazon-music-icon.png";
 import applePodcastsIcon from "@/assets/apple-podcasts-icon.png";
-import iheartIcon from "@/assets/iheart-icon.png";
 
-const BUZZSPROUT_LISTEN_URL = "https://www.buzzsprout.com/2617075";
 const YOUTUBE_PLAYLIST_URL = "https://www.youtube.com/playlist?list=PLQPsuAxFpCf4Cv1sKnlw8EPWCaCbeZ-8C";
 const YOUTUBE_PLAYLIST_EMBED_URL = "https://www.youtube.com/embed/videoseries?list=PLQPsuAxFpCf4Cv1sKnlw8EPWCaCbeZ-8C";
 
 const platformLinks = [
-  { icon: spotifyIcon, alt: "Spotify", href: "https://open.spotify.com/show/59IYYFkvsbUh3Su78ltJhx" },
+  { icon: spotifyIcon, alt: "Spotify", href: "https://open.spotify.com/show/033hNyynBYWKL9tLmU7P9K" },
   { icon: amazonMusicIcon, alt: "Amazon Music", href: "https://music.amazon.com/podcasts/b17d41b2-d62e-4e88-a625-37d2769f17dc" },
-  { icon: applePodcastsIcon, alt: "Apple Podcasts (coming soon)", href: BUZZSPROUT_LISTEN_URL },
-  { icon: iheartIcon, alt: "iHeart Radio", href: "https://iheart.com/podcast/223164906" },
+  { icon: applePodcastsIcon, alt: "Apple Podcasts", href: "https://podcasts.apple.com/us/podcast/femme-on-the-spectrum/id1772577762" },
 ];
 
 interface ApiEpisode {
