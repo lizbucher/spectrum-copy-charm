@@ -1,6 +1,6 @@
 import { useState } from "react";
 import Header from "@/components/Header";
-import { ArrowRight, ArrowLeft, RotateCcw, CheckCircle2, Mail, Loader2 } from "lucide-react";
+import { ArrowRight, ArrowLeft, RotateCcw, CheckCircle2, Mail, Loader2, Download } from "lucide-react";
 import { api, QuizResponse } from "@/lib/api";
 
 interface QuizQuestion { id: number; question: string; category: string; }
@@ -287,6 +287,13 @@ const AutismQuiz = () => {
               <p className="text-sm font-body text-muted-foreground leading-relaxed">
                 <strong className="text-foreground">Important:</strong> This is a self-reflection tool, not a clinical assessment. Autism presents very differently in women and is frequently missed. If this resonated, consider a professional who specializes in autism assessment for women and adults.
               </p>
+            </div>
+
+            <div className="mb-10">
+              <a href="/freebie/12-signs.pdf" target="_blank" rel="noopener noreferrer" download
+                className="inline-flex items-center justify-center gap-2 bg-primary text-primary-foreground px-6 py-3 rounded-full font-body font-semibold text-sm hover:opacity-90 transition-opacity">
+                <Download size={16} /> Download the free guide: The 12 Signs of Late-Diagnosed AuDHD in Women
+              </a>
             </div>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
