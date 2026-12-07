@@ -142,7 +142,7 @@ const Episodes = () => {
                       </p>
                     </div>
                     {ep.audioUrl && (
-                      <audio controls preload="none" className="w-full mb-3">
+                      <audio controls preload="metadata" className="w-full mb-3">
                         <source src={ep.audioUrl} type="audio/mpeg" />
                       </audio>
                     )}
