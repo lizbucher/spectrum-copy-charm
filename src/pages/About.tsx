@@ -198,7 +198,7 @@ const About = () => {
           </h3>
           <div className="w-12 h-0.5 bg-primary mb-8" />
           <p className="text-base font-body text-foreground leading-relaxed mb-4">
-            When I'm not studying for my MSW or recording the podcast, I'm navigating the beautiful chaos of raising two boys. You'll usually find me with my cream English Golden, Rosie, by my side (and forever carrying the memory of Tucker, my beloved yellow lab).
+            When I'm not studying for my MSW or recording the podcast, I'm navigating the beautiful chaos of raising my son Max. You'll usually find me with my cream English Golden, Rosie, by my side (and forever carrying the memory of Tucker, my beloved yellow lab).
           </p>
           <p className="text-base font-body text-foreground leading-relaxed">
             I love music that makes you feel something, travel that expands your mind, and conversations that go deep fast.
