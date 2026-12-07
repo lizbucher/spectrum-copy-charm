@@ -4,13 +4,11 @@ import aboutPortrait from "@/assets/about-portrait.png";
 import spotifyIcon from "@/assets/spotify-icon.png";
 import amazonIcon from "@/assets/amazon-music-icon.png";
 import appleIcon from "@/assets/apple-podcasts-icon.png";
-import iheartIcon from "@/assets/iheart-icon.png";
 
 const platformLinks = [
-  { icon: spotifyIcon, href: "https://open.spotify.com/show/59IYYFkvsbUh3Su78ltJhx", alt: "Spotify" },
+  { icon: spotifyIcon, href: "https://open.spotify.com/show/033hNyynBYWKL9tLmU7P9K", alt: "Spotify" },
   { icon: amazonIcon, href: "https://music.amazon.com/podcasts/b17d41b2-d62e-4e88-a625-37d2769f17dc", alt: "Amazon Music" },
-  { icon: appleIcon, href: "https://podcasts.apple.com/us/podcast/femme-on-the-spectrum-autism-high-functioning-female/id1772086556", alt: "Apple Podcasts" },
-  { icon: iheartIcon, href: "https://iheart.com/podcast/223164906", alt: "iHeartRadio" },
+  { icon: appleIcon, href: "https://podcasts.apple.com/us/podcast/femme-on-the-spectrum/id1772577762", alt: "Apple Podcasts" },
 ];
 
 const HeroSection = () => {
@@ -35,7 +33,7 @@ const HeroSection = () => {
             Unmasking the Reality of Neurodivergent Womanhood.
           </h1>
           <p className="text-base font-body text-foreground leading-relaxed mb-8 fade-in fade-in-delay-2">
-            I spent decades feeling like everyone else had a script to life that I was never given. My late diagnosis of autism and ADHD was the missing key. Now, as a survivor, a mother, and an MSW candidate aiming for private practice, I'm turning that lived experience into a roadmap for others. \"Femme on the Spectrum\" is where we dissect life scenarios to find the truth, humor, and power in our unique wiring. We don't do surface-level here.
+            I spent decades feeling like everyone else had a script to life that I was never given. My late diagnosis of autism and ADHD was the missing key. Now, as a survivor, a mother, and an MSW candidate aiming for private practice, I'm turning that lived experience into a roadmap for others. "Femme on the Spectrum" is where we dissect life scenarios to find the truth, humor, and power in our unique wiring. We don't do surface-level here.
           </p>
           <a
             href="#episodes"
