@@ -23,7 +23,7 @@ const MeetHostSection = () => {
           <div className="fade-in fade-in-delay-2">
             <div className="w-12 h-0.5 bg-primary mb-6" />
             <p className="text-base font-body text-foreground leading-relaxed">
-              Hi, I'm Elizabeth. I'm a seeker of truth, a lover of dance, a mother to two boys, and—as it turns out—very, very autistic. For years, I thought I was just 'intense' or 'difficult,' when really, my brain was just running a much more interesting operating system. I created this space for the women who have been called 'too much' or 'too blunt' for simply stating the facts. Expect deep dives into the autistic psyche, a healthy dose of sarcasm, and a complete refusal to settle for anything less than the truth. I'm here to help you realize that your 'red flags' are actually just your finely tuned discernment.
+              Hi, I'm Elizabeth. I'm a seeker of truth, a lover of dance, a mom to my son Max, and—as it turns out—very, very autistic. For years, I thought I was just 'intense' or 'difficult,' when really, my brain was just running a much more interesting operating system. I created this space for the women who have been called 'too much' or 'too blunt' for simply stating the facts. Expect deep dives into the autistic psyche, a healthy dose of sarcasm, and a complete refusal to settle for anything less than the truth. I'm here to help you realize that your 'red flags' are actually just your finely tuned discernment.
             </p>
           </div>
 
