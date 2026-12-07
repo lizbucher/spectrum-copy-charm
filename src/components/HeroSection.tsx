@@ -26,7 +26,7 @@ const HeroSection = () => {
       </div>
 
       {/* Right content */}
-      <div className="flex-1 flex flex-col justify-center px-8 md:px-16 lg:px-20 pt-24 pb-16">
+      <div className="flex-1 flex flex-col justify-center px-8 md:px-16 lg:px-20 pt-32 md:pt-36 pb-16">
         <div className="max-w-2xl">
           <p className="text-sm font-body text-muted-foreground mb-4 fade-in">
             With Liz Bucher, MSW Graduate Candidate
@@ -35,7 +35,7 @@ const HeroSection = () => {
             Unmasking the Reality of Neurodivergent Womanhood.
           </h1>
           <p className="text-base font-body text-foreground leading-relaxed mb-8 fade-in fade-in-delay-2">
-            I spent decades feeling like everyone else had a script to life that I was never given. My late diagnosis of autism and ADHD was the missing key. Now, as a survivor, a mother, and an MSW candidate aiming for private practice, I'm turning that lived experience into a roadmap for others. "Femme on the Spectrum" is where we dissect life scenarios to find the truth, humor, and power in our unique wiring. We don't do surface-level here.
+            I spent decades feeling like everyone else had a script to life that I was never given. My late diagnosis of autism and ADHD was the missing key. Now, as a survivor, a mother, and an MSW candidate aiming for private practice, I'm turning that lived experience into a roadmap for others. \"Femme on the Spectrum\" is where we dissect life scenarios to find the truth, humor, and power in our unique wiring. We don't do surface-level here.
           </p>
           <a
             href="#episodes"
