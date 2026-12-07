@@ -109,7 +109,7 @@ const Episodes = () => {
             <div className="text-center py-20">
               <h3 className="text-2xl font-display font-bold text-foreground mb-3">Episodes coming soon</h3>
               <p className="font-body text-foreground/70 max-w-xl mx-auto mb-6">
-                We're loading 53 episodes back into the feed. In the meantime, you can listen to all past episodes on Apple, Spotify, Amazon, and iHeart using the buttons above.
+                We're loading 53 episodes back into the feed. In the meantime, you can listen to all past episodes on Apple, Spotify, and Amazon using the buttons above.
               </p>
             </div>
           )}
