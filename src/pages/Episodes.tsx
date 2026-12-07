@@ -8,6 +8,8 @@ import applePodcastsIcon from "@/assets/apple-podcasts-icon.png";
 import iheartIcon from "@/assets/iheart-icon.png";
 
 const BUZZSPROUT_LISTEN_URL = "https://www.buzzsprout.com/2617075";
+const YOUTUBE_PLAYLIST_URL = "https://www.youtube.com/playlist?list=PLQPsuAxFpCf4Cv1sKnlw8EPWCaCbeZ-8C";
+const YOUTUBE_PLAYLIST_EMBED_URL = "https://www.youtube.com/embed/videoseries?list=PLQPsuAxFpCf4Cv1sKnlw8EPWCaCbeZ-8C";
 
 const platformLinks = [
   { icon: spotifyIcon, alt: "Spotify", href: "https://open.spotify.com/show/59IYYFkvsbUh3Su78ltJhx" },
@@ -162,6 +164,36 @@ const Episodes = () => {
               })}
             </div>
           )}
+        </div>
+      </section>
+
+      <section className="section-padding bg-section-warm">
+        <div className="max-w-6xl mx-auto">
+          <h2 className="text-3xl md:text-4xl font-display font-bold text-foreground mb-4">
+            Watch on YouTube
+          </h2>
+          <p className="font-body text-foreground/70 max-w-2xl mb-8">
+            Prefer to watch? Every episode is on YouTube too — the full playlist is right here.
+          </p>
+          <div className="overflow-hidden rounded-2xl">
+            <iframe
+              className="w-full aspect-video"
+              src={YOUTUBE_PLAYLIST_EMBED_URL}
+              title="Femme on the Spectrum — full episode playlist"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowFullScreen
+            />
+          </div>
+          <p className="font-body text-foreground/70 mt-6">
+            <a
+              className="underline text-primary"
+              href={YOUTUBE_PLAYLIST_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Open the full playlist on YouTube
+            </a>
+          </p>
         </div>
       </section>
 
