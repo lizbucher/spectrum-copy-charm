@@ -17,7 +17,7 @@ const Header = () => {
     <header className="absolute top-0 left-0 right-0 z-50 bg-transparent">
       <div className="flex items-center justify-between px-6 md:px-12 lg:px-20 py-4">
         <div className="min-w-0 flex-1" />
-        <a href="#" className="flex shrink-0 items-center">
+        <a href="/" className="flex shrink-0 items-center">
           <img src={logo} alt="Femme on the Spectrum" className="h-14 md:h-16 w-auto shrink-0" />
         </a>
         <nav className="hidden min-w-0 flex-1 items-center justify-end gap-5 md:flex lg:gap-8">
