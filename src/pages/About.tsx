@@ -106,7 +106,7 @@ const About = () => {
                 I realized I wasn't broken. I was a neurodivergent woman living in a neurotypical world, surviving on grit and pattern recognition.
               </p>
               <p className="text-base font-body text-foreground leading-relaxed">
-                I look at my boys now—Max and his younger brother Gavin (born 2022)—and I refuse to let them inherit the shame or the confusion. And I refuse to let other women navigate this alone.
+                I look at my son Max now—and I refuse to let him inherit the shame or the confusion. And I refuse to let other women navigate this alone.
               </p>
             </div>
             <div className="fade-in fade-in-delay-3 text-center md:text-left">
