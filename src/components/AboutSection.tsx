@@ -19,7 +19,7 @@ const AboutSection = () => {
               If you are here, you probably know the feeling of being "too much" and "not enough" all at the same time. You know the exhaustion of high-functioning masking, the chaos of a brain that never stops connecting dots, and the loneliness of seeing the world in a way nobody else seems to understand..
             </p>
             <a
-              href="#"
+              href="/about"
               className="inline-flex items-center gap-2 text-primary font-body font-semibold text-sm hover:gap-3 transition-all duration-300"
             >
               Read More <ArrowRight size={16} />
