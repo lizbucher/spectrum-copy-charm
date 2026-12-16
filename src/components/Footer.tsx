@@ -3,7 +3,9 @@ import logo from "@/assets/logo.jpg";
 
 const footerLinks = [
   { label: "Home", href: "/" },
-  { label: "Episodes", href: "/episodes" },
+  { label: "Videos", href: "/watch" },
+  { label: "Audio", href: "/listen" },
+  { label: "Blog", href: "/blog" },
   { label: "Autism Quiz", href: "/autism-quiz" },
   { label: "About", href: "/about" },
   { label: "Contact", href: "/#contact" },

@@ -5,6 +5,7 @@ import { Play, Loader2 } from "lucide-react";
 import spotifyIcon from "@/assets/spotify-icon.png";
 import amazonMusicIcon from "@/assets/amazon-music-icon.png";
 import applePodcastsIcon from "@/assets/apple-podcasts-icon.png";
+import { EpisodeCards } from "./EpisodeList";
 
 const YOUTUBE_PLAYLIST_URL = "https://www.youtube.com/playlist?list=PLQPsuAxFpCf4Cv1sKnlw8EPWCaCbeZ-8C";
 const YOUTUBE_PLAYLIST_EMBED_URL = "https://www.youtube.com/embed/videoseries?list=PLQPsuAxFpCf4Cv1sKnlw8EPWCaCbeZ-8C";
@@ -65,7 +66,7 @@ const Episodes = () => {
       <section className="pt-32 md:pt-40 pb-8 bg-section-warm">
         <div className="max-w-4xl mx-auto px-6 text-center">
           <h1 className="text-4xl md:text-5xl font-display font-bold text-foreground mb-4">
-            Episodes
+            Audio
           </h1>
           <p className="text-base md:text-lg font-body text-foreground/70 max-w-2xl mx-auto">
             New episodes drop weekly. Listen on your favorite platform — or right here.
@@ -83,6 +84,13 @@ const Episodes = () => {
         </div>
       </section>
 
+
+      {/* New episodes: audio versions, each linking to the video and blog post */}
+      <section className="pb-12 bg-section-warm px-6">
+        <h2 className="text-center text-2xl md:text-3xl font-display font-bold text-foreground mb-8">New episodes</h2>
+        <EpisodeCards mode="listen" />
+        <h2 className="text-center text-2xl md:text-3xl font-display font-bold text-foreground mt-16">All past episodes</h2>
+      </section>
       <section className="section-padding bg-section-warm">
         <div className="max-w-6xl mx-auto">
           {isLoading && (
