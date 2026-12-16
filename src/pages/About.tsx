@@ -20,11 +20,11 @@ const About = () => {
       {/* Hero banner with portrait */}
       <section className="relative">
         <div className="grid md:grid-cols-2">
-          <div className="h-64 md:h-[420px]">
+          <div className="h-[28rem] md:h-[640px]">
             <img
               src={aboutPortrait}
               alt="Elizabeth Bucher"
-              className="w-full h-full object-cover object-top"
+              className="w-full h-full object-cover object-[center_18%]"
             />
           </div>
           <div className="flex items-center justify-center p-10 md:p-16 bg-background">
